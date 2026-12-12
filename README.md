@@ -1,3 +1,4 @@
 # devops_notes
-First commit
-Two commit
+- First commit
+- Two commit
+- Three commit
